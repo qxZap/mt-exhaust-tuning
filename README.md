@@ -1,5 +1,8 @@
 # Exhaust Tuning
 
+> **Moved.** This is now the Exhaust tab of [ECU Tuning](https://github.com/qxZap/mt-ecu-tuning), and this repo is no longer updated.
+> Do not install both: delete `mt_plugin_ExhaustTuning.dll` and `qxZap_ExhaustTuning_P.pak`. Exhausts you built are kept.
+
 Plugin that adds Exhaust Tuning to the garage's Tuning menu. The parts you pick and their sizes shape the exhaust's sound, per vehicle.
 
 - **Headers:** equal or unequal length.
